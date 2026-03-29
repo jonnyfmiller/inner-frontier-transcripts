@@ -1,0 +1,17 @@
+# API keys
+.env
+
+# Audio files (too large for git)
+data/audio/
+
+# Raw Deepgram responses
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
