@@ -1,0 +1,307 @@
+# Inner Frontier Podcast - Theme Taxonomy
+
+**79 episodes** across **10 themes**
+
+---
+
+## Themes
+
+- [Attention, Distraction & Technology](#attention-distraction--technology) (8 episodes)
+- [Courage, Fear & Resilience](#courage-fear--resilience) (4 episodes)
+- [Creativity, Curiosity & Self-Authorship](#creativity-curiosity--self-authorship) (19 episodes)
+- [Embodiment & Somatics](#embodiment--somatics) (4 episodes)
+- [Inner Transformation & Shadow Work](#inner-transformation--shadow-work) (52 episodes)
+- [Leadership & Conscious Work](#leadership--conscious-work) (22 episodes)
+- [Meaning, Wonder & Aliveness](#meaning-wonder--aliveness) (35 episodes)
+- [Nervous System & Breathwork](#nervous-system--breathwork) (79 episodes)
+- [Psychedelics & Altered States](#psychedelics--altered-states) (5 episodes)
+- [Relationships, Ritual & Belonging](#relationships-ritual--belonging) (9 episodes)
+
+---
+
+## Attention, Distraction & Technology
+
+*8 episodes*
+
+- **#2** David Whyte on Courage as a Measure of Our Heartfelt Participation with Life -- Life (2019-06-14) [transcript](../transcripts/2019-06-14-david-whyte-on-courage-as-a-measure-of-our-heartfelt-participation-with-life/transcript_clean.md)
+- **#24** Mindfulness, Language Learning & The Four Causes of Procrastination with Arthur Worsley -- Arthur Worsley (2020-11-19) [transcript](../transcripts/2020-11-19-mindfulness-language-learning-the-four-causes-of-procrastination-with-arthur-worsley/transcript_clean.md)
+- **#25** Designing a GPS for Navigating Challenging Emotions with Cris Beasley -- Cris Beasley (2020-11-19) [transcript](../transcripts/2020-11-19-designing-a-gps-for-navigating-challenging-emotions-with-cris-beasley/transcript_clean.md)
+- **#28** Overcoming Imposter Syndrome & Re-Claiming Your Attention with Award Winning Poet Max Stossel -- Award Winning Poet Max Stossel (2021-06-05) [transcript](../transcripts/2021-06-05-overcoming-imposter-syndrome-re-claiming-your-attention-with-award-winning-poet-max-stossel/transcript_clean.md) (primary)
+- **#39** New Frontiers of Breathwork: Translating the Language of the Breath & Cultivating Nervous System Resilience with Ed Dangerfield -- Ed Dangerfield (2022-06-22) [transcript](../transcripts/2022-06-22-new-frontiers-of-breathwork-translating-the-language-of-the-breath-cultivating-nervous-system-resilience-with-ed-dangerfield/transcript_clean.md)
+- **#42** Mental Resilience, Cognitive Canaries & High-Stakes Decision Making with Retired Poker Pro Chris Sparks -- Retired Poker Pro Chris Sparks (2022-10-07) [transcript](../transcripts/2022-10-07-mental-resilience-cognitive-canaries-high-stakes-decision-making-with-retired-poker-pro-chris-sparks/transcript_clean.md)
+- **#43** In-Depth Protocols for Nervous System Thriving with Grimhood -- Grimhood (2022-11-25) [transcript](../transcripts/2022-11-25-in-depth-protocols-for-nervous-system-thriving-with-grimhood/transcript_clean.md)
+- **#78** Defence Against the Dark Arts of Distraction with Jay Vidyarthi -- Jay Vidyarthi (2025-09-30) [transcript](../transcripts/2025-09-30-defence-against-the-dark-arts-of-distraction-with-jay-vidyarthi/transcript_clean.md) (primary)
+
+## Courage, Fear & Resilience
+
+*4 episodes*
+
+- **#3** Embracing Uncertainty & Radical Curiosity with Leo Babauta -- Leo Babauta (2019-06-22) [transcript](../transcripts/2019-06-22-embracing-uncertainty-radical-curiosity-with-leo-babauta/transcript_clean.md)
+- **#34** Blueprints for Civilisation, Post-traumatic Growth & Re-imagining the Role of the Human with Dr. Zachary Stein -- Dr. Zachary Stein (2021-12-23) [transcript](../transcripts/2021-12-23-blueprints-for-civilisation-post-traumatic-growth-re-imagining-the-role-of-the-human-with-dr-zachary-stein/transcript_clean.md)
+- **#38** What Creates Lasting Transformation? From Homeless Heroin Addict to Prolific Podcaster + Behaviour Change Coach with Eric Zimmer -- Eric Zimmer (2022-04-10) [transcript](../transcripts/2022-04-10-what-creates-lasting-transformation-from-homeless-heroin-addict-to-prolific-podcaster-behaviour-change-coach-with-eric-zimmer/transcript_clean.md)
+- **#48** Transforming Fear into Excitement with Extreme Sports Athlete & Executive Coach Brett Kistler  (2023-03-30) [transcript](../transcripts/2023-03-30-transforming-fear-into-excitement-with-extreme-sports-athlete-executive-coach-brett-kistler/transcript_clean.md)
+
+## Creativity, Curiosity & Self-Authorship
+
+*19 episodes*
+
+- **#1** Kinaesthetic Literacy & Yoga as a Technology for Cultivating Good Humans with Karina Guthrie -- Karina Guthrie (2019-06-12) [transcript](../transcripts/2019-06-12-kinaesthetic-literacy-yoga-as-a-technology-for-cultivating-good-humans-with-karina-guthrie/transcript_clean.md)
+- **#2** David Whyte on Courage as a Measure of Our Heartfelt Participation with Life -- Life (2019-06-14) [transcript](../transcripts/2019-06-14-david-whyte-on-courage-as-a-measure-of-our-heartfelt-participation-with-life/transcript_clean.md)
+- **#4** A Rare Glimpse into the Future of Higher Education with Austin Louis -- Austin Louis (2019-06-27) [transcript](../transcripts/2019-06-27-a-rare-glimpse-into-the-future-of-higher-education-with-austin-louis/transcript_clean.md)
+- **#5** Chasing Curiosity as a Career Path with Anna Starkey -- Anna Starkey (2019-07-02) [transcript](../transcripts/2019-07-02-chasing-curiosity-as-a-career-path-with-anna-starkey/transcript_clean.md)
+- **#6** Rewilding Ourselves on Spaceship Earth with Dan Burgess -- Dan Burgess (2019-07-09) [transcript](../transcripts/2019-07-09-rewilding-ourselves-on-spaceship-earth-with-dan-burgess/transcript_clean.md)
+- **#7** Insights from a Year in Silence, Designing the 'Jedi Warrior Program' & Advice from the Dalai Lama with Joel Levey -- Joel Levey (2019-07-23) [transcript](../transcripts/2019-07-23-insights-from-a-year-in-silence-designing-the-jedi-warrior-program-advice-from-the-dalai-lama-with-joel-levey/transcript_clean.md)
+- **#10** Astronomy as a Lens to Understand Yourself with Kevin Hainline -- Kevin Hainline (2019-09-05) [transcript](../transcripts/2019-09-05-astronomy-as-a-lens-to-understand-yourself-with-kevin-hainline/transcript_clean.md)
+- **#11** Tiago Forte on Intuition, Breathwork & What it Feels like to Have a Second Brain (2019-09-12) [transcript](../transcripts/2019-09-12-tiago-forte-on-intuition-breathwork-what-it-feels-like-to-have-a-second-brain/transcript_clean.md)
+- **#13** Cultivating Curiosity, Self-Authorship & Mindframing with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2019-10-25) [transcript](../transcripts/2019-10-25-cultivating-curiosity-self-authorship-mindframing-with-anne-laure-le-cunff/transcript_clean.md)
+- **#15** Eating Knowledge & The Art of Productive Disagreement with Buster Benson -- Buster Benson (2019-11-19) [transcript](../transcripts/2019-11-19-eating-knowledge-the-art-of-productive-disagreement-with-buster-benson/transcript_clean.md)
+- **#20** The Subtle Art of Facilitation with Andi Cuddington -- Andi Cuddington (2020-05-31) [transcript](../transcripts/2020-05-31-the-subtle-art-of-facilitation-with-andi-cuddington/transcript_clean.md)
+- **#23** Creating Smart Luck & Engineering Serendipity with Dr. Christian Busch -- Dr. Christian Busch (2020-11-09) [transcript](../transcripts/2020-11-09-creating-smart-luck-engineering-serendipity-with-dr-christian-busch/transcript_clean.md)
+- **#28** Overcoming Imposter Syndrome & Re-Claiming Your Attention with Award Winning Poet Max Stossel -- Award Winning Poet Max Stossel (2021-06-05) [transcript](../transcripts/2021-06-05-overcoming-imposter-syndrome-re-claiming-your-attention-with-award-winning-poet-max-stossel/transcript_clean.md)
+- **#32** The Art of Asking Questions, Incentivising Negative Effort & Deconstructing Human Perception with Malcolm Ocean -- Malcolm Ocean (2021-11-04) [transcript](../transcripts/2021-11-04-the-art-of-asking-questions-incentivising-negative-effort-deconstructing-human-perception-with-malcolm-ocean/transcript_clean.md)
+- **#36** Being in Service to Life with Charles Eisenstein -- Charles Eisenstein (2022-03-17) [transcript](../transcripts/2022-03-17-being-in-service-to-life-with-charles-eisenstein/transcript_clean.md)
+- **#37** The Pathless Path & The Magic of Non-Doing with Paul Millerd -- Paul Millerd (2022-03-28) [transcript](../transcripts/2022-03-28-the-pathless-path-the-magic-of-non-doing-with-paul-millerd/transcript_clean.md)
+- **#52** Derek Sivers on How to Negotiate Anything, The Joys of Parenthood & Why Nothing You Believe is True (2023-08-23) [transcript](../transcripts/2023-08-23-derek-sivers-on-how-to-negotiate-anything-the-joys-of-parenthood-why-nothing-you-believe-is-true/transcript_clean.md)
+- **#71** Focusing on What Matters Most with Nat Eliason -- Nat Eliason (2025-02-20) [transcript](../transcripts/2025-02-20-focusing-on-what-matters-most-with-nat-eliason/transcript_clean.md)
+- **#77** Harnessing the Power of Belief with Nir Eyal -- Nir Eyal (2025-09-22) [transcript](../transcripts/2025-09-22-harnessing-the-power-of-belief-with-nir-eyal/transcript_clean.md)
+
+## Embodiment & Somatics
+
+*4 episodes*
+
+- **#17** Breathwork, The Cure For Anxiety? with Edward Dangerfield -- Edward Dangerfield (2020-01-08) [transcript](../transcripts/2020-01-08-breathwork-the-cure-for-anxiety-with-edward-dangerfield/transcript_clean.md)
+- **#41** The Art & Science of Leveraging Your Physiology with Aaron Alexander -- Aaron Alexander (2022-09-15) [transcript](../transcripts/2022-09-15-the-art-science-of-leveraging-your-physiology-with-aaron-alexander/transcript_clean.md)
+- **#43** Human Zoo Counter-Measures & Breaking Breath-Hold Records with Erwan Le Corre -- Erwan Le Corre (2022-11-01) [transcript](../transcripts/2022-11-01-human-zoo-counter-measures-breaking-breath-hold-records-with-erwan-le-corre/transcript_clean.md)
+- **#76** Behind the Scenes of Nervous System Mastery (2025-09-16) [transcript](../transcripts/2025-09-16-behind-the-scenes-of-nervous-system-mastery/transcript_clean.md)
+
+## Inner Transformation & Shadow Work
+
+*52 episodes*
+
+- **#4** A Rare Glimpse into the Future of Higher Education with Austin Louis -- Austin Louis (2019-06-27) [transcript](../transcripts/2019-06-27-a-rare-glimpse-into-the-future-of-higher-education-with-austin-louis/transcript_clean.md)
+- **#6** Rewilding Ourselves on Spaceship Earth with Dan Burgess -- Dan Burgess (2019-07-09) [transcript](../transcripts/2019-07-09-rewilding-ourselves-on-spaceship-earth-with-dan-burgess/transcript_clean.md)
+- **#7** Insights from a Year in Silence, Designing the 'Jedi Warrior Program' & Advice from the Dalai Lama with Joel Levey -- Joel Levey (2019-07-23) [transcript](../transcripts/2019-07-23-insights-from-a-year-in-silence-designing-the-jedi-warrior-program-advice-from-the-dalai-lama-with-joel-levey/transcript_clean.md)
+- **#8** The Big Wave Surfer Planting Seeds for Future Generations (2019-08-06) [transcript](../transcripts/2019-08-06-the-big-wave-surfer-planting-seeds-for-future-generations/transcript_clean.md)
+- **#9** Life Lessons from 12 year Old Conscious Fashion Entrepreneur Hanalei Swan (2019-08-22) [transcript](../transcripts/2019-08-22-life-lessons-from-12-year-old-conscious-fashion-entrepreneur-hanalei-swan/transcript_clean.md)
+- **#12** Cory Allen on The Joyful Absurdity of Existence (2019-09-23) [transcript](../transcripts/2019-09-23-cory-allen-on-the-joyful-absurdity-of-existence/transcript_clean.md)
+- **#13** Cultivating Curiosity, Self-Authorship & Mindframing with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2019-10-25) [transcript](../transcripts/2019-10-25-cultivating-curiosity-self-authorship-mindframing-with-anne-laure-le-cunff/transcript_clean.md)
+- **#14** Curiosity, Grief, Wonder & The Privilege of Being Alive with Mike Slavin -- Mike Slavin (2019-11-11) [transcript](../transcripts/2019-11-11-curiosity-grief-wonder-the-privilege-of-being-alive-with-mike-slavin/transcript_clean.md)
+- **#15** Eating Knowledge & The Art of Productive Disagreement with Buster Benson -- Buster Benson (2019-11-19) [transcript](../transcripts/2019-11-19-eating-knowledge-the-art-of-productive-disagreement-with-buster-benson/transcript_clean.md)
+- **#16** Imagining Life Beyond Total Work with Andrew Taggart -- Andrew Taggart (2019-12-07) [transcript](../transcripts/2019-12-07-imagining-life-beyond-total-work-with-andrew-taggart/transcript_clean.md)
+- **#17** Breathwork, The Cure For Anxiety? with Edward Dangerfield -- Edward Dangerfield (2020-01-08) [transcript](../transcripts/2020-01-08-breathwork-the-cure-for-anxiety-with-edward-dangerfield/transcript_clean.md)
+- **#18** Making Mischief, Navigating Self-Doubt & Cultivating Leadership with Andy Sparks -- Andy Sparks (2020-03-03) [transcript](../transcripts/2020-03-03-making-mischief-navigating-self-doubt-cultivating-leadership-with-andy-sparks/transcript_clean.md)
+- **#19** Exploring Emotional Intelligence + Perfectionism with Emile Steenveld -- Emile Steenveld (2020-03-10) [transcript](../transcripts/2020-03-10-exploring-emotional-intelligence-perfectionism-with-emile-steenveld/transcript_clean.md)
+- **#21** Make Your Myth, Face Your Shadow & Own Your Truth with Erick Godsey -- Erick Godsey (2020-06-08) [transcript](../transcripts/2020-06-08-make-your-myth-face-your-shadow-own-your-truth-with-erick-godsey/transcript_clean.md)
+- **#24** Mindfulness, Language Learning & The Four Causes of Procrastination with Arthur Worsley -- Arthur Worsley (2020-11-19) [transcript](../transcripts/2020-11-19-mindfulness-language-learning-the-four-causes-of-procrastination-with-arthur-worsley/transcript_clean.md)
+- **#25** Designing a GPS for Navigating Challenging Emotions with Cris Beasley -- Cris Beasley (2020-11-19) [transcript](../transcripts/2020-11-19-designing-a-gps-for-navigating-challenging-emotions-with-cris-beasley/transcript_clean.md) (primary)
+- **#26** How to Human: Exploring Soul Initiation, Mythopoetic Identity & The Spiritual Adventure with Depth Psychologist & Wilderness Guide Dr. Bill Plotkin (2021-05-04) [transcript](../transcripts/2021-05-04-how-to-human-exploring-soul-initiation-mythopoetic-identity-the-spiritual-adventure-with-depth-psychologist-wilderness-guide-dr-bill-plotkin/transcript_clean.md)
+- **#27** Jamie Wheal on The Meaning Crisis, Hedonic Engineering & Forging a Culture of Post-Traumatic Growth (2021-05-20) [transcript](../transcripts/2021-05-20-jamie-wheal-on-the-meaning-crisis-hedonic-engineering-forging-a-culture-of-post-traumatic-growth/transcript_clean.md)
+- **#29** Effing the Ineffable, Re-Imagining Love & Relieving Reality of Its Seriousness with Alice Frank -- Alice Frank (2021-06-21) [transcript](../transcripts/2021-06-21-effing-the-ineffable-re-imagining-love-relieving-reality-of-its-seriousness-with-alice-frank/transcript_clean.md)
+- **#30** The Science of the Nervous System, Functional Breathwork Training and Our Sixth Sense of Interoception with Conni Biesalski -- Conni Biesalski (2021-09-16) [transcript](../transcripts/2021-09-16-the-science-of-the-nervous-system-functional-breathwork-training-and-our-sixth-sense-of-interoception-with-conni-biesalski/transcript_clean.md)
+- **#34** Blueprints for Civilisation, Post-traumatic Growth & Re-imagining the Role of the Human with Dr. Zachary Stein -- Dr. Zachary Stein (2021-12-23) [transcript](../transcripts/2021-12-23-blueprints-for-civilisation-post-traumatic-growth-re-imagining-the-role-of-the-human-with-dr-zachary-stein/transcript_clean.md)
+- **#35** Meditation Myth-Busting, Finding Alignment & Living an Effortless Life with Michael King -- Michael King (2022-01-09) [transcript](../transcripts/2022-01-09-meditation-myth-busting-finding-alignment-living-an-effortless-life-with-michael-king/transcript_clean.md)
+- **#36** Being in Service to Life with Charles Eisenstein -- Charles Eisenstein (2022-03-17) [transcript](../transcripts/2022-03-17-being-in-service-to-life-with-charles-eisenstein/transcript_clean.md)
+- **#40** Achieve More, Grind Less & Increase Your Aliveness with Michael Ashcroft -- Michael Ashcroft (2022-09-01) [transcript](../transcripts/2022-09-01-achieve-more-grind-less-increase-your-aliveness-with-michael-ashcroft/transcript_clean.md)
+- **#43** Human Zoo Counter-Measures & Breaking Breath-Hold Records with Erwan Le Corre -- Erwan Le Corre (2022-11-01) [transcript](../transcripts/2022-11-01-human-zoo-counter-measures-breaking-breath-hold-records-with-erwan-le-corre/transcript_clean.md)
+- **#43** In-Depth Protocols for Nervous System Thriving with Grimhood -- Grimhood (2022-11-25) [transcript](../transcripts/2022-11-25-in-depth-protocols-for-nervous-system-thriving-with-grimhood/transcript_clean.md)
+- **#44** Deep Fix: Exploring Hakomi & Ayahuasca as Antidotes to Addiction with Alex Olshonsky -- Alex Olshonsky (2023-01-26) [transcript](../transcripts/2023-01-26-deep-fix-exploring-hakomi-ayahuasca-as-antidotes-to-addiction-with-alex-olshonsky/transcript_clean.md)
+- **#45** Exploring Somatics, Breathwork & Emotional Fluidity with Jonny Miller & Christofer Lövgren -- Jonny Miller & Christofer Lövgren (2023-02-15) [transcript](../transcripts/2023-02-15-exploring-somatics-breathwork-emotional-fluidity-with-jonny-miller-christofer-l-vgren/transcript_clean.md)
+- **#46** The Orchestra of Ancient Healing Wisdom & Practices with Dr. John Churchill -- Dr. John Churchill (2023-03-08) [transcript](../transcripts/2023-03-08-the-orchestra-of-ancient-healing-wisdom-practices-with-dr-john-churchill/transcript_clean.md) (primary)
+- **#47** Brushes with Insanity, Insights from Solitude & The Inner Adventure with Daniel Thorson (2023-03-22) [transcript](../transcripts/2023-03-22-brushes-with-insanity-insights-from-solitude-the-inner-adventure-with-daniel-thorson/transcript_clean.md)
+- **#48** Transforming Fear into Excitement with Extreme Sports Athlete & Executive Coach Brett Kistler  (2023-03-30) [transcript](../transcripts/2023-03-30-transforming-fear-into-excitement-with-extreme-sports-athlete-executive-coach-brett-kistler/transcript_clean.md)
+- **#49** Growth Loops, Fertile Uncertainty & Ayahuasca Revelations with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2023-04-25) [transcript](../transcripts/2023-04-25-growth-loops-fertile-uncertainty-ayahuasca-revelations-with-anne-laure-le-cunff/transcript_clean.md)
+- **#50** Is Kyle Kowalski the World's Most Curious Human? (2023-05-02) [transcript](../transcripts/2023-05-02-is-kyle-kowalski-the-worlds-most-curious-human/transcript_clean.md)
+- **#52** Derek Sivers on How to Negotiate Anything, The Joys of Parenthood & Why Nothing You Believe is True (2023-08-23) [transcript](../transcripts/2023-08-23-derek-sivers-on-how-to-negotiate-anything-the-joys-of-parenthood-why-nothing-you-believe-is-true/transcript_clean.md)
+- **#54** Have We Solved Mental Healthcare? Exploring Psychedelic Therapy for Lasting Transformation with Dr Michael Yang -- Dr Michael Yang (2023-09-21) [transcript](../transcripts/2023-09-21-have-we-solved-mental-healthcare-exploring-psychedelic-therapy-for-lasting-transformation-with-dr-michael-yang/transcript_clean.md) (primary)
+- **#55** How to Find Your Inner Light with Matt Maruca -- Matt Maruca (2023-09-30) [transcript](../transcripts/2023-09-30-how-to-find-your-inner-light-with-matt-maruca/transcript_clean.md)
+- **#56** The Value of Wilderness-Based Rites of Passage with Brooks Barron -- Brooks Barron (2023-10-26) [transcript](../transcripts/2023-10-26-the-value-of-wilderness-based-rites-of-passage-with-brooks-barron/transcript_clean.md) (primary)
+- **#57** Increase Your Nervous System Capacity with Ryan Duey -- Ryan Duey (2023-11-08) [transcript](../transcripts/2023-11-08-increase-your-nervous-system-capacity-with-ryan-duey/transcript_clean.md)
+- **#59** The Reason Self Development is Fundamentally Flawed with Steve March -- Steve March (2023-12-18) [transcript](../transcripts/2023-12-18-the-reason-self-development-is-fundamentally-flawed-with-steve-march/transcript_clean.md)
+- **#60** Courage as a Measure of Our Heartfelt Participation with Life with David Whyte -- Life with David Whyte (2024-01-01) [transcript](../transcripts/2024-01-01-courage-as-a-measure-of-our-heartfelt-participation-with-life-with-david-whyte/transcript_clean.md)
+- **#61** Insights from Groundbreaking MDMA Research with MAPS Therapist Marcela Ot’alora -- MAPS Therapist Marcela Ot’alora (2024-01-29) [transcript](../transcripts/2024-01-29-insights-from-groundbreaking-mdma-research-with-maps-therapist-marcela-ot-alora/transcript_clean.md)
+- **#62** Discovering the Hero's Journey to Wholeness with Ben Katt -- Ben Katt (2024-08-17) [transcript](../transcripts/2024-08-17-discovering-the-heros-journey-to-wholeness-with-ben-katt/transcript_clean.md)
+- **#65** How to Conquer Public Speaking Anxiety with Tristan de Montebello -- Tristan de Montebello (2024-09-05) [transcript](../transcripts/2024-09-05-how-to-conquer-public-speaking-anxiety-with-tristan-de-montebello/transcript_clean.md)
+- **#66** Overcoming the Inner-Critic, Reclaiming Aliveness & Learning Somatic Intuition with River Kenna -- River Kenna (2024-09-11) [transcript](../transcripts/2024-09-11-overcoming-the-inner-critic-reclaiming-aliveness-learning-somatic-intuition-with-river-kenna/transcript_clean.md)
+- **#67** Meet the Man Reimagining Neuroscience: Michael Edward Johnson (2024-12-17) [transcript](../transcripts/2024-12-17-meet-the-man-reimagining-neuroscience-michael-edward-johnson/transcript_clean.md)
+- **#69** You Are One Question Away From a Completely Different Life with Marc Champagne -- Marc Champagne (2025-02-05) [transcript](../transcripts/2025-02-05-you-are-one-question-away-from-a-completely-different-life-with-marc-champagne/transcript_clean.md)
+- **#70** Embracing Twilight Zones, Self-Exploration & Living with OCD with Dan Shipper -- OCD with Dan Shipper (2025-02-11) [transcript](../transcripts/2025-02-11-embracing-twilight-zones-self-exploration-living-with-ocd-with-dan-shipper/transcript_clean.md)
+- **#72** Unlocking Embodied Leadership with Franziska Gonder -- Franziska Gonder (2025-04-07) [transcript](../transcripts/2025-04-07-unlocking-embodied-leadership-with-franziska-gonder/transcript_clean.md)
+- **#73** Common Pitfalls on the Path of Inner Transformation with Joe Hudson -- Joe Hudson (2025-08-24) [transcript](../transcripts/2025-08-24-common-pitfalls-on-the-path-of-inner-transformation-with-joe-hudson/transcript_clean.md)
+- **#74** Tackling the Mental Health Crisis using Ketamine-Assisted Therapy with Dylan Beynon -- Dylan Beynon (2025-09-01) [transcript](../transcripts/2025-09-01-tackling-the-mental-health-crisis-using-ketamine-assisted-therapy-with-dylan-beynon/transcript_clean.md)
+- **#75** The Five Pillars for Improving Male Fertility with Josh Paigen -- Josh Paigen (2025-09-10) [transcript](../transcripts/2025-09-10-the-five-pillars-for-improving-male-fertility-with-josh-paigen/transcript_clean.md)
+- **#78** Defence Against the Dark Arts of Distraction with Jay Vidyarthi -- Jay Vidyarthi (2025-09-30) [transcript](../transcripts/2025-09-30-defence-against-the-dark-arts-of-distraction-with-jay-vidyarthi/transcript_clean.md)
+
+## Leadership & Conscious Work
+
+*22 episodes*
+
+- **#5** Chasing Curiosity as a Career Path with Anna Starkey -- Anna Starkey (2019-07-02) [transcript](../transcripts/2019-07-02-chasing-curiosity-as-a-career-path-with-anna-starkey/transcript_clean.md)
+- **#9** Life Lessons from 12 year Old Conscious Fashion Entrepreneur Hanalei Swan (2019-08-22) [transcript](../transcripts/2019-08-22-life-lessons-from-12-year-old-conscious-fashion-entrepreneur-hanalei-swan/transcript_clean.md)
+- **#11** Tiago Forte on Intuition, Breathwork & What it Feels like to Have a Second Brain (2019-09-12) [transcript](../transcripts/2019-09-12-tiago-forte-on-intuition-breathwork-what-it-feels-like-to-have-a-second-brain/transcript_clean.md)
+- **#16** Imagining Life Beyond Total Work with Andrew Taggart -- Andrew Taggart (2019-12-07) [transcript](../transcripts/2019-12-07-imagining-life-beyond-total-work-with-andrew-taggart/transcript_clean.md)
+- **#18** Making Mischief, Navigating Self-Doubt & Cultivating Leadership with Andy Sparks -- Andy Sparks (2020-03-03) [transcript](../transcripts/2020-03-03-making-mischief-navigating-self-doubt-cultivating-leadership-with-andy-sparks/transcript_clean.md)
+- **#19** Exploring Emotional Intelligence + Perfectionism with Emile Steenveld -- Emile Steenveld (2020-03-10) [transcript](../transcripts/2020-03-10-exploring-emotional-intelligence-perfectionism-with-emile-steenveld/transcript_clean.md)
+- **#23** Creating Smart Luck & Engineering Serendipity with Dr. Christian Busch -- Dr. Christian Busch (2020-11-09) [transcript](../transcripts/2020-11-09-creating-smart-luck-engineering-serendipity-with-dr-christian-busch/transcript_clean.md)
+- **#30** The Science of the Nervous System, Functional Breathwork Training and Our Sixth Sense of Interoception with Conni Biesalski -- Conni Biesalski (2021-09-16) [transcript](../transcripts/2021-09-16-the-science-of-the-nervous-system-functional-breathwork-training-and-our-sixth-sense-of-interoception-with-conni-biesalski/transcript_clean.md)
+- **#32** The Art of Asking Questions, Incentivising Negative Effort & Deconstructing Human Perception with Malcolm Ocean -- Malcolm Ocean (2021-11-04) [transcript](../transcripts/2021-11-04-the-art-of-asking-questions-incentivising-negative-effort-deconstructing-human-perception-with-malcolm-ocean/transcript_clean.md)
+- **#35** Meditation Myth-Busting, Finding Alignment & Living an Effortless Life with Michael King -- Michael King (2022-01-09) [transcript](../transcripts/2022-01-09-meditation-myth-busting-finding-alignment-living-an-effortless-life-with-michael-king/transcript_clean.md)
+- **#38** What Creates Lasting Transformation? From Homeless Heroin Addict to Prolific Podcaster + Behaviour Change Coach with Eric Zimmer -- Eric Zimmer (2022-04-10) [transcript](../transcripts/2022-04-10-what-creates-lasting-transformation-from-homeless-heroin-addict-to-prolific-podcaster-behaviour-change-coach-with-eric-zimmer/transcript_clean.md)
+- **#39** New Frontiers of Breathwork: Translating the Language of the Breath & Cultivating Nervous System Resilience with Ed Dangerfield -- Ed Dangerfield (2022-06-22) [transcript](../transcripts/2022-06-22-new-frontiers-of-breathwork-translating-the-language-of-the-breath-cultivating-nervous-system-resilience-with-ed-dangerfield/transcript_clean.md)
+- **#41** The Art & Science of Leveraging Your Physiology with Aaron Alexander -- Aaron Alexander (2022-09-15) [transcript](../transcripts/2022-09-15-the-art-science-of-leveraging-your-physiology-with-aaron-alexander/transcript_clean.md)
+- **#42** Mental Resilience, Cognitive Canaries & High-Stakes Decision Making with Retired Poker Pro Chris Sparks -- Retired Poker Pro Chris Sparks (2022-10-07) [transcript](../transcripts/2022-10-07-mental-resilience-cognitive-canaries-high-stakes-decision-making-with-retired-poker-pro-chris-sparks/transcript_clean.md) (primary)
+- **#51** Becoming Fully Yourself, What AI Wants, Family Rituals & Rites of Passage with Kevin Kelly -- Kevin Kelly (2023-05-16) [transcript](../transcripts/2023-05-16-becoming-fully-yourself-what-ai-wants-family-rituals-rites-of-passage-with-kevin-kelly/transcript_clean.md)
+- **#53** A Radical Playbook for Full Aliveness with Jim Dethmer  -- Jim Dethmer (2023-09-08) [transcript](../transcripts/2023-09-08-a-radical-playbook-for-full-aliveness-with-jim-dethmer/transcript_clean.md)
+- **#57** Increase Your Nervous System Capacity with Ryan Duey -- Ryan Duey (2023-11-08) [transcript](../transcripts/2023-11-08-increase-your-nervous-system-capacity-with-ryan-duey/transcript_clean.md)
+- **#58** How to Win the Game of Life with Khe Hy -- Khe Hy (2023-12-06) [transcript](../transcripts/2023-12-06-how-to-win-the-game-of-life-with-khe-hy/transcript_clean.md)
+- **#63** Leadership and the Longing to Belong with Jerry Colonna -- Jerry Colonna (2024-08-21) [transcript](../transcripts/2024-08-21-leadership-and-the-longing-to-belong-with-jerry-colonna/transcript_clean.md)
+- **#64** Optimizing Your Life for Enjoyment with Ali Abdaal -- Ali Abdaal (2024-08-26) [transcript](../transcripts/2024-08-26-optimizing-your-life-for-enjoyment-with-ali-abdaal/transcript_clean.md)
+- **#72** Unlocking Embodied Leadership with Franziska Gonder -- Franziska Gonder (2025-04-07) [transcript](../transcripts/2025-04-07-unlocking-embodied-leadership-with-franziska-gonder/transcript_clean.md)
+- **#76** Behind the Scenes of Nervous System Mastery (2025-09-16) [transcript](../transcripts/2025-09-16-behind-the-scenes-of-nervous-system-mastery/transcript_clean.md)
+
+## Meaning, Wonder & Aliveness
+
+*35 episodes*
+
+- **#3** Embracing Uncertainty & Radical Curiosity with Leo Babauta -- Leo Babauta (2019-06-22) [transcript](../transcripts/2019-06-22-embracing-uncertainty-radical-curiosity-with-leo-babauta/transcript_clean.md)
+- **#8** The Big Wave Surfer Planting Seeds for Future Generations (2019-08-06) [transcript](../transcripts/2019-08-06-the-big-wave-surfer-planting-seeds-for-future-generations/transcript_clean.md)
+- **#10** Astronomy as a Lens to Understand Yourself with Kevin Hainline -- Kevin Hainline (2019-09-05) [transcript](../transcripts/2019-09-05-astronomy-as-a-lens-to-understand-yourself-with-kevin-hainline/transcript_clean.md)
+- **#12** Cory Allen on The Joyful Absurdity of Existence (2019-09-23) [transcript](../transcripts/2019-09-23-cory-allen-on-the-joyful-absurdity-of-existence/transcript_clean.md)
+- **#14** Curiosity, Grief, Wonder & The Privilege of Being Alive with Mike Slavin -- Mike Slavin (2019-11-11) [transcript](../transcripts/2019-11-11-curiosity-grief-wonder-the-privilege-of-being-alive-with-mike-slavin/transcript_clean.md)
+- **#20** The Subtle Art of Facilitation with Andi Cuddington -- Andi Cuddington (2020-05-31) [transcript](../transcripts/2020-05-31-the-subtle-art-of-facilitation-with-andi-cuddington/transcript_clean.md)
+- **#22** The Everyday Wizardry of Ritual with Casper Ter Kuile -- Casper Ter Kuile (2020-06-22) [transcript](../transcripts/2020-06-22-the-everyday-wizardry-of-ritual-with-casper-ter-kuile/transcript_clean.md)
+- **#26** How to Human: Exploring Soul Initiation, Mythopoetic Identity & The Spiritual Adventure with Depth Psychologist & Wilderness Guide Dr. Bill Plotkin (2021-05-04) [transcript](../transcripts/2021-05-04-how-to-human-exploring-soul-initiation-mythopoetic-identity-the-spiritual-adventure-with-depth-psychologist-wilderness-guide-dr-bill-plotkin/transcript_clean.md)
+- **#27** Jamie Wheal on The Meaning Crisis, Hedonic Engineering & Forging a Culture of Post-Traumatic Growth (2021-05-20) [transcript](../transcripts/2021-05-20-jamie-wheal-on-the-meaning-crisis-hedonic-engineering-forging-a-culture-of-post-traumatic-growth/transcript_clean.md)
+- **#31** Exploring the Three Marriages of Self, Work and Partnership with Kelly Wilde -- Kelly Wilde (2021-10-13) [transcript](../transcripts/2021-10-13-exploring-the-three-marriages-of-self-work-and-partnership-with-kelly-wilde/transcript_clean.md)
+- **#33** Redefining Emotional Freedom, Exploring Healthy Ambition & Accessing Deep Joy with Joe Hudson -- Joe Hudson (2021-12-07) [transcript](../transcripts/2021-12-07-redefining-emotional-freedom-exploring-healthy-ambition-accessing-deep-joy-with-joe-hudson/transcript_clean.md)
+- **#40** Achieve More, Grind Less & Increase Your Aliveness with Michael Ashcroft -- Michael Ashcroft (2022-09-01) [transcript](../transcripts/2022-09-01-achieve-more-grind-less-increase-your-aliveness-with-michael-ashcroft/transcript_clean.md)
+- **#45** Exploring Somatics, Breathwork & Emotional Fluidity with Jonny Miller & Christofer Lövgren -- Jonny Miller & Christofer Lövgren (2023-02-15) [transcript](../transcripts/2023-02-15-exploring-somatics-breathwork-emotional-fluidity-with-jonny-miller-christofer-l-vgren/transcript_clean.md)
+- **#47** Brushes with Insanity, Insights from Solitude & The Inner Adventure with Daniel Thorson (2023-03-22) [transcript](../transcripts/2023-03-22-brushes-with-insanity-insights-from-solitude-the-inner-adventure-with-daniel-thorson/transcript_clean.md)
+- **#50** Is Kyle Kowalski the World's Most Curious Human? (2023-05-02) [transcript](../transcripts/2023-05-02-is-kyle-kowalski-the-worlds-most-curious-human/transcript_clean.md)
+- **#53** A Radical Playbook for Full Aliveness with Jim Dethmer  -- Jim Dethmer (2023-09-08) [transcript](../transcripts/2023-09-08-a-radical-playbook-for-full-aliveness-with-jim-dethmer/transcript_clean.md)
+- **#55** How to Find Your Inner Light with Matt Maruca -- Matt Maruca (2023-09-30) [transcript](../transcripts/2023-09-30-how-to-find-your-inner-light-with-matt-maruca/transcript_clean.md)
+- **#56** The Value of Wilderness-Based Rites of Passage with Brooks Barron -- Brooks Barron (2023-10-26) [transcript](../transcripts/2023-10-26-the-value-of-wilderness-based-rites-of-passage-with-brooks-barron/transcript_clean.md)
+- **#58** How to Win the Game of Life with Khe Hy -- Khe Hy (2023-12-06) [transcript](../transcripts/2023-12-06-how-to-win-the-game-of-life-with-khe-hy/transcript_clean.md)
+- **#59** The Reason Self Development is Fundamentally Flawed with Steve March -- Steve March (2023-12-18) [transcript](../transcripts/2023-12-18-the-reason-self-development-is-fundamentally-flawed-with-steve-march/transcript_clean.md)
+- **#60** Courage as a Measure of Our Heartfelt Participation with Life with David Whyte -- Life with David Whyte (2024-01-01) [transcript](../transcripts/2024-01-01-courage-as-a-measure-of-our-heartfelt-participation-with-life-with-david-whyte/transcript_clean.md)
+- **#61** Insights from Groundbreaking MDMA Research with MAPS Therapist Marcela Ot’alora -- MAPS Therapist Marcela Ot’alora (2024-01-29) [transcript](../transcripts/2024-01-29-insights-from-groundbreaking-mdma-research-with-maps-therapist-marcela-ot-alora/transcript_clean.md)
+- **#62** Discovering the Hero's Journey to Wholeness with Ben Katt -- Ben Katt (2024-08-17) [transcript](../transcripts/2024-08-17-discovering-the-heros-journey-to-wholeness-with-ben-katt/transcript_clean.md)
+- **#63** Leadership and the Longing to Belong with Jerry Colonna -- Jerry Colonna (2024-08-21) [transcript](../transcripts/2024-08-21-leadership-and-the-longing-to-belong-with-jerry-colonna/transcript_clean.md)
+- **#64** Optimizing Your Life for Enjoyment with Ali Abdaal -- Ali Abdaal (2024-08-26) [transcript](../transcripts/2024-08-26-optimizing-your-life-for-enjoyment-with-ali-abdaal/transcript_clean.md)
+- **#65** How to Conquer Public Speaking Anxiety with Tristan de Montebello -- Tristan de Montebello (2024-09-05) [transcript](../transcripts/2024-09-05-how-to-conquer-public-speaking-anxiety-with-tristan-de-montebello/transcript_clean.md)
+- **#66** Overcoming the Inner-Critic, Reclaiming Aliveness & Learning Somatic Intuition with River Kenna -- River Kenna (2024-09-11) [transcript](../transcripts/2024-09-11-overcoming-the-inner-critic-reclaiming-aliveness-learning-somatic-intuition-with-river-kenna/transcript_clean.md)
+- **#67** Meet the Man Reimagining Neuroscience: Michael Edward Johnson (2024-12-17) [transcript](../transcripts/2024-12-17-meet-the-man-reimagining-neuroscience-michael-edward-johnson/transcript_clean.md)
+- **#68** Minimum Viable Woo, Trusting Curiosity & Navigating a Dark Night of the Soul with Tom Morgan -- Tom Morgan (2025-01-06) [transcript](../transcripts/2025-01-06-minimum-viable-woo-trusting-curiosity-navigating-a-dark-night-of-the-soul-with-tom-morgan/transcript_clean.md)
+- **#69** You Are One Question Away From a Completely Different Life with Marc Champagne -- Marc Champagne (2025-02-05) [transcript](../transcripts/2025-02-05-you-are-one-question-away-from-a-completely-different-life-with-marc-champagne/transcript_clean.md)
+- **#70** Embracing Twilight Zones, Self-Exploration & Living with OCD with Dan Shipper -- OCD with Dan Shipper (2025-02-11) [transcript](../transcripts/2025-02-11-embracing-twilight-zones-self-exploration-living-with-ocd-with-dan-shipper/transcript_clean.md)
+- **#71** Focusing on What Matters Most with Nat Eliason -- Nat Eliason (2025-02-20) [transcript](../transcripts/2025-02-20-focusing-on-what-matters-most-with-nat-eliason/transcript_clean.md)
+- **#73** Common Pitfalls on the Path of Inner Transformation with Joe Hudson -- Joe Hudson (2025-08-24) [transcript](../transcripts/2025-08-24-common-pitfalls-on-the-path-of-inner-transformation-with-joe-hudson/transcript_clean.md)
+- **#75** The Five Pillars for Improving Male Fertility with Josh Paigen -- Josh Paigen (2025-09-10) [transcript](../transcripts/2025-09-10-the-five-pillars-for-improving-male-fertility-with-josh-paigen/transcript_clean.md)
+- **#77** Harnessing the Power of Belief with Nir Eyal -- Nir Eyal (2025-09-22) [transcript](../transcripts/2025-09-22-harnessing-the-power-of-belief-with-nir-eyal/transcript_clean.md)
+
+## Nervous System & Breathwork
+
+*79 episodes*
+
+- **#1** Kinaesthetic Literacy & Yoga as a Technology for Cultivating Good Humans with Karina Guthrie -- Karina Guthrie (2019-06-12) [transcript](../transcripts/2019-06-12-kinaesthetic-literacy-yoga-as-a-technology-for-cultivating-good-humans-with-karina-guthrie/transcript_clean.md) (primary)
+- **#2** David Whyte on Courage as a Measure of Our Heartfelt Participation with Life -- Life (2019-06-14) [transcript](../transcripts/2019-06-14-david-whyte-on-courage-as-a-measure-of-our-heartfelt-participation-with-life/transcript_clean.md) (primary)
+- **#3** Embracing Uncertainty & Radical Curiosity with Leo Babauta -- Leo Babauta (2019-06-22) [transcript](../transcripts/2019-06-22-embracing-uncertainty-radical-curiosity-with-leo-babauta/transcript_clean.md) (primary)
+- **#4** A Rare Glimpse into the Future of Higher Education with Austin Louis -- Austin Louis (2019-06-27) [transcript](../transcripts/2019-06-27-a-rare-glimpse-into-the-future-of-higher-education-with-austin-louis/transcript_clean.md) (primary)
+- **#5** Chasing Curiosity as a Career Path with Anna Starkey -- Anna Starkey (2019-07-02) [transcript](../transcripts/2019-07-02-chasing-curiosity-as-a-career-path-with-anna-starkey/transcript_clean.md) (primary)
+- **#6** Rewilding Ourselves on Spaceship Earth with Dan Burgess -- Dan Burgess (2019-07-09) [transcript](../transcripts/2019-07-09-rewilding-ourselves-on-spaceship-earth-with-dan-burgess/transcript_clean.md) (primary)
+- **#7** Insights from a Year in Silence, Designing the 'Jedi Warrior Program' & Advice from the Dalai Lama with Joel Levey -- Joel Levey (2019-07-23) [transcript](../transcripts/2019-07-23-insights-from-a-year-in-silence-designing-the-jedi-warrior-program-advice-from-the-dalai-lama-with-joel-levey/transcript_clean.md) (primary)
+- **#8** The Big Wave Surfer Planting Seeds for Future Generations (2019-08-06) [transcript](../transcripts/2019-08-06-the-big-wave-surfer-planting-seeds-for-future-generations/transcript_clean.md) (primary)
+- **#9** Life Lessons from 12 year Old Conscious Fashion Entrepreneur Hanalei Swan (2019-08-22) [transcript](../transcripts/2019-08-22-life-lessons-from-12-year-old-conscious-fashion-entrepreneur-hanalei-swan/transcript_clean.md) (primary)
+- **#10** Astronomy as a Lens to Understand Yourself with Kevin Hainline -- Kevin Hainline (2019-09-05) [transcript](../transcripts/2019-09-05-astronomy-as-a-lens-to-understand-yourself-with-kevin-hainline/transcript_clean.md) (primary)
+- **#11** Tiago Forte on Intuition, Breathwork & What it Feels like to Have a Second Brain (2019-09-12) [transcript](../transcripts/2019-09-12-tiago-forte-on-intuition-breathwork-what-it-feels-like-to-have-a-second-brain/transcript_clean.md) (primary)
+- **#12** Cory Allen on The Joyful Absurdity of Existence (2019-09-23) [transcript](../transcripts/2019-09-23-cory-allen-on-the-joyful-absurdity-of-existence/transcript_clean.md) (primary)
+- **#13** Cultivating Curiosity, Self-Authorship & Mindframing with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2019-10-25) [transcript](../transcripts/2019-10-25-cultivating-curiosity-self-authorship-mindframing-with-anne-laure-le-cunff/transcript_clean.md) (primary)
+- **#14** Curiosity, Grief, Wonder & The Privilege of Being Alive with Mike Slavin -- Mike Slavin (2019-11-11) [transcript](../transcripts/2019-11-11-curiosity-grief-wonder-the-privilege-of-being-alive-with-mike-slavin/transcript_clean.md) (primary)
+- **#15** Eating Knowledge & The Art of Productive Disagreement with Buster Benson -- Buster Benson (2019-11-19) [transcript](../transcripts/2019-11-19-eating-knowledge-the-art-of-productive-disagreement-with-buster-benson/transcript_clean.md) (primary)
+- **#16** Imagining Life Beyond Total Work with Andrew Taggart -- Andrew Taggart (2019-12-07) [transcript](../transcripts/2019-12-07-imagining-life-beyond-total-work-with-andrew-taggart/transcript_clean.md) (primary)
+- **#17** Breathwork, The Cure For Anxiety? with Edward Dangerfield -- Edward Dangerfield (2020-01-08) [transcript](../transcripts/2020-01-08-breathwork-the-cure-for-anxiety-with-edward-dangerfield/transcript_clean.md) (primary)
+- **#18** Making Mischief, Navigating Self-Doubt & Cultivating Leadership with Andy Sparks -- Andy Sparks (2020-03-03) [transcript](../transcripts/2020-03-03-making-mischief-navigating-self-doubt-cultivating-leadership-with-andy-sparks/transcript_clean.md) (primary)
+- **#19** Exploring Emotional Intelligence + Perfectionism with Emile Steenveld -- Emile Steenveld (2020-03-10) [transcript](../transcripts/2020-03-10-exploring-emotional-intelligence-perfectionism-with-emile-steenveld/transcript_clean.md) (primary)
+- **#20** The Subtle Art of Facilitation with Andi Cuddington -- Andi Cuddington (2020-05-31) [transcript](../transcripts/2020-05-31-the-subtle-art-of-facilitation-with-andi-cuddington/transcript_clean.md) (primary)
+- **#21** Make Your Myth, Face Your Shadow & Own Your Truth with Erick Godsey -- Erick Godsey (2020-06-08) [transcript](../transcripts/2020-06-08-make-your-myth-face-your-shadow-own-your-truth-with-erick-godsey/transcript_clean.md)
+- **#22** The Everyday Wizardry of Ritual with Casper Ter Kuile -- Casper Ter Kuile (2020-06-22) [transcript](../transcripts/2020-06-22-the-everyday-wizardry-of-ritual-with-casper-ter-kuile/transcript_clean.md) (primary)
+- **#23** Creating Smart Luck & Engineering Serendipity with Dr. Christian Busch -- Dr. Christian Busch (2020-11-09) [transcript](../transcripts/2020-11-09-creating-smart-luck-engineering-serendipity-with-dr-christian-busch/transcript_clean.md) (primary)
+- **#24** Mindfulness, Language Learning & The Four Causes of Procrastination with Arthur Worsley -- Arthur Worsley (2020-11-19) [transcript](../transcripts/2020-11-19-mindfulness-language-learning-the-four-causes-of-procrastination-with-arthur-worsley/transcript_clean.md) (primary)
+- **#25** Designing a GPS for Navigating Challenging Emotions with Cris Beasley -- Cris Beasley (2020-11-19) [transcript](../transcripts/2020-11-19-designing-a-gps-for-navigating-challenging-emotions-with-cris-beasley/transcript_clean.md)
+- **#26** How to Human: Exploring Soul Initiation, Mythopoetic Identity & The Spiritual Adventure with Depth Psychologist & Wilderness Guide Dr. Bill Plotkin (2021-05-04) [transcript](../transcripts/2021-05-04-how-to-human-exploring-soul-initiation-mythopoetic-identity-the-spiritual-adventure-with-depth-psychologist-wilderness-guide-dr-bill-plotkin/transcript_clean.md) (primary)
+- **#27** Jamie Wheal on The Meaning Crisis, Hedonic Engineering & Forging a Culture of Post-Traumatic Growth (2021-05-20) [transcript](../transcripts/2021-05-20-jamie-wheal-on-the-meaning-crisis-hedonic-engineering-forging-a-culture-of-post-traumatic-growth/transcript_clean.md) (primary)
+- **#28** Overcoming Imposter Syndrome & Re-Claiming Your Attention with Award Winning Poet Max Stossel -- Award Winning Poet Max Stossel (2021-06-05) [transcript](../transcripts/2021-06-05-overcoming-imposter-syndrome-re-claiming-your-attention-with-award-winning-poet-max-stossel/transcript_clean.md)
+- **#29** Effing the Ineffable, Re-Imagining Love & Relieving Reality of Its Seriousness with Alice Frank -- Alice Frank (2021-06-21) [transcript](../transcripts/2021-06-21-effing-the-ineffable-re-imagining-love-relieving-reality-of-its-seriousness-with-alice-frank/transcript_clean.md) (primary)
+- **#30** The Science of the Nervous System, Functional Breathwork Training and Our Sixth Sense of Interoception with Conni Biesalski -- Conni Biesalski (2021-09-16) [transcript](../transcripts/2021-09-16-the-science-of-the-nervous-system-functional-breathwork-training-and-our-sixth-sense-of-interoception-with-conni-biesalski/transcript_clean.md) (primary)
+- **#31** Exploring the Three Marriages of Self, Work and Partnership with Kelly Wilde -- Kelly Wilde (2021-10-13) [transcript](../transcripts/2021-10-13-exploring-the-three-marriages-of-self-work-and-partnership-with-kelly-wilde/transcript_clean.md) (primary)
+- **#32** The Art of Asking Questions, Incentivising Negative Effort & Deconstructing Human Perception with Malcolm Ocean -- Malcolm Ocean (2021-11-04) [transcript](../transcripts/2021-11-04-the-art-of-asking-questions-incentivising-negative-effort-deconstructing-human-perception-with-malcolm-ocean/transcript_clean.md) (primary)
+- **#33** Redefining Emotional Freedom, Exploring Healthy Ambition & Accessing Deep Joy with Joe Hudson -- Joe Hudson (2021-12-07) [transcript](../transcripts/2021-12-07-redefining-emotional-freedom-exploring-healthy-ambition-accessing-deep-joy-with-joe-hudson/transcript_clean.md) (primary)
+- **#34** Blueprints for Civilisation, Post-traumatic Growth & Re-imagining the Role of the Human with Dr. Zachary Stein -- Dr. Zachary Stein (2021-12-23) [transcript](../transcripts/2021-12-23-blueprints-for-civilisation-post-traumatic-growth-re-imagining-the-role-of-the-human-with-dr-zachary-stein/transcript_clean.md) (primary)
+- **#35** Meditation Myth-Busting, Finding Alignment & Living an Effortless Life with Michael King -- Michael King (2022-01-09) [transcript](../transcripts/2022-01-09-meditation-myth-busting-finding-alignment-living-an-effortless-life-with-michael-king/transcript_clean.md) (primary)
+- **#36** Being in Service to Life with Charles Eisenstein -- Charles Eisenstein (2022-03-17) [transcript](../transcripts/2022-03-17-being-in-service-to-life-with-charles-eisenstein/transcript_clean.md) (primary)
+- **#37** The Pathless Path & The Magic of Non-Doing with Paul Millerd -- Paul Millerd (2022-03-28) [transcript](../transcripts/2022-03-28-the-pathless-path-the-magic-of-non-doing-with-paul-millerd/transcript_clean.md) (primary)
+- **#38** What Creates Lasting Transformation? From Homeless Heroin Addict to Prolific Podcaster + Behaviour Change Coach with Eric Zimmer -- Eric Zimmer (2022-04-10) [transcript](../transcripts/2022-04-10-what-creates-lasting-transformation-from-homeless-heroin-addict-to-prolific-podcaster-behaviour-change-coach-with-eric-zimmer/transcript_clean.md) (primary)
+- **#39** New Frontiers of Breathwork: Translating the Language of the Breath & Cultivating Nervous System Resilience with Ed Dangerfield -- Ed Dangerfield (2022-06-22) [transcript](../transcripts/2022-06-22-new-frontiers-of-breathwork-translating-the-language-of-the-breath-cultivating-nervous-system-resilience-with-ed-dangerfield/transcript_clean.md) (primary)
+- **#40** Achieve More, Grind Less & Increase Your Aliveness with Michael Ashcroft -- Michael Ashcroft (2022-09-01) [transcript](../transcripts/2022-09-01-achieve-more-grind-less-increase-your-aliveness-with-michael-ashcroft/transcript_clean.md) (primary)
+- **#41** The Art & Science of Leveraging Your Physiology with Aaron Alexander -- Aaron Alexander (2022-09-15) [transcript](../transcripts/2022-09-15-the-art-science-of-leveraging-your-physiology-with-aaron-alexander/transcript_clean.md) (primary)
+- **#42** Mental Resilience, Cognitive Canaries & High-Stakes Decision Making with Retired Poker Pro Chris Sparks -- Retired Poker Pro Chris Sparks (2022-10-07) [transcript](../transcripts/2022-10-07-mental-resilience-cognitive-canaries-high-stakes-decision-making-with-retired-poker-pro-chris-sparks/transcript_clean.md)
+- **#43** Human Zoo Counter-Measures & Breaking Breath-Hold Records with Erwan Le Corre -- Erwan Le Corre (2022-11-01) [transcript](../transcripts/2022-11-01-human-zoo-counter-measures-breaking-breath-hold-records-with-erwan-le-corre/transcript_clean.md) (primary)
+- **#43** In-Depth Protocols for Nervous System Thriving with Grimhood -- Grimhood (2022-11-25) [transcript](../transcripts/2022-11-25-in-depth-protocols-for-nervous-system-thriving-with-grimhood/transcript_clean.md) (primary)
+- **#44** Deep Fix: Exploring Hakomi & Ayahuasca as Antidotes to Addiction with Alex Olshonsky -- Alex Olshonsky (2023-01-26) [transcript](../transcripts/2023-01-26-deep-fix-exploring-hakomi-ayahuasca-as-antidotes-to-addiction-with-alex-olshonsky/transcript_clean.md) (primary)
+- **#45** Exploring Somatics, Breathwork & Emotional Fluidity with Jonny Miller & Christofer Lövgren -- Jonny Miller & Christofer Lövgren (2023-02-15) [transcript](../transcripts/2023-02-15-exploring-somatics-breathwork-emotional-fluidity-with-jonny-miller-christofer-l-vgren/transcript_clean.md) (primary)
+- **#46** The Orchestra of Ancient Healing Wisdom & Practices with Dr. John Churchill -- Dr. John Churchill (2023-03-08) [transcript](../transcripts/2023-03-08-the-orchestra-of-ancient-healing-wisdom-practices-with-dr-john-churchill/transcript_clean.md)
+- **#47** Brushes with Insanity, Insights from Solitude & The Inner Adventure with Daniel Thorson (2023-03-22) [transcript](../transcripts/2023-03-22-brushes-with-insanity-insights-from-solitude-the-inner-adventure-with-daniel-thorson/transcript_clean.md) (primary)
+- **#48** Transforming Fear into Excitement with Extreme Sports Athlete & Executive Coach Brett Kistler  (2023-03-30) [transcript](../transcripts/2023-03-30-transforming-fear-into-excitement-with-extreme-sports-athlete-executive-coach-brett-kistler/transcript_clean.md) (primary)
+- **#49** Growth Loops, Fertile Uncertainty & Ayahuasca Revelations with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2023-04-25) [transcript](../transcripts/2023-04-25-growth-loops-fertile-uncertainty-ayahuasca-revelations-with-anne-laure-le-cunff/transcript_clean.md) (primary)
+- **#50** Is Kyle Kowalski the World's Most Curious Human? (2023-05-02) [transcript](../transcripts/2023-05-02-is-kyle-kowalski-the-worlds-most-curious-human/transcript_clean.md) (primary)
+- **#51** Becoming Fully Yourself, What AI Wants, Family Rituals & Rites of Passage with Kevin Kelly -- Kevin Kelly (2023-05-16) [transcript](../transcripts/2023-05-16-becoming-fully-yourself-what-ai-wants-family-rituals-rites-of-passage-with-kevin-kelly/transcript_clean.md) (primary)
+- **#52** Derek Sivers on How to Negotiate Anything, The Joys of Parenthood & Why Nothing You Believe is True (2023-08-23) [transcript](../transcripts/2023-08-23-derek-sivers-on-how-to-negotiate-anything-the-joys-of-parenthood-why-nothing-you-believe-is-true/transcript_clean.md) (primary)
+- **#53** A Radical Playbook for Full Aliveness with Jim Dethmer  -- Jim Dethmer (2023-09-08) [transcript](../transcripts/2023-09-08-a-radical-playbook-for-full-aliveness-with-jim-dethmer/transcript_clean.md) (primary)
+- **#54** Have We Solved Mental Healthcare? Exploring Psychedelic Therapy for Lasting Transformation with Dr Michael Yang -- Dr Michael Yang (2023-09-21) [transcript](../transcripts/2023-09-21-have-we-solved-mental-healthcare-exploring-psychedelic-therapy-for-lasting-transformation-with-dr-michael-yang/transcript_clean.md)
+- **#55** How to Find Your Inner Light with Matt Maruca -- Matt Maruca (2023-09-30) [transcript](../transcripts/2023-09-30-how-to-find-your-inner-light-with-matt-maruca/transcript_clean.md) (primary)
+- **#56** The Value of Wilderness-Based Rites of Passage with Brooks Barron -- Brooks Barron (2023-10-26) [transcript](../transcripts/2023-10-26-the-value-of-wilderness-based-rites-of-passage-with-brooks-barron/transcript_clean.md)
+- **#57** Increase Your Nervous System Capacity with Ryan Duey -- Ryan Duey (2023-11-08) [transcript](../transcripts/2023-11-08-increase-your-nervous-system-capacity-with-ryan-duey/transcript_clean.md) (primary)
+- **#58** How to Win the Game of Life with Khe Hy -- Khe Hy (2023-12-06) [transcript](../transcripts/2023-12-06-how-to-win-the-game-of-life-with-khe-hy/transcript_clean.md) (primary)
+- **#59** The Reason Self Development is Fundamentally Flawed with Steve March -- Steve March (2023-12-18) [transcript](../transcripts/2023-12-18-the-reason-self-development-is-fundamentally-flawed-with-steve-march/transcript_clean.md) (primary)
+- **#60** Courage as a Measure of Our Heartfelt Participation with Life with David Whyte -- Life with David Whyte (2024-01-01) [transcript](../transcripts/2024-01-01-courage-as-a-measure-of-our-heartfelt-participation-with-life-with-david-whyte/transcript_clean.md) (primary)
+- **#61** Insights from Groundbreaking MDMA Research with MAPS Therapist Marcela Ot’alora -- MAPS Therapist Marcela Ot’alora (2024-01-29) [transcript](../transcripts/2024-01-29-insights-from-groundbreaking-mdma-research-with-maps-therapist-marcela-ot-alora/transcript_clean.md) (primary)
+- **#62** Discovering the Hero's Journey to Wholeness with Ben Katt -- Ben Katt (2024-08-17) [transcript](../transcripts/2024-08-17-discovering-the-heros-journey-to-wholeness-with-ben-katt/transcript_clean.md) (primary)
+- **#63** Leadership and the Longing to Belong with Jerry Colonna -- Jerry Colonna (2024-08-21) [transcript](../transcripts/2024-08-21-leadership-and-the-longing-to-belong-with-jerry-colonna/transcript_clean.md) (primary)
+- **#64** Optimizing Your Life for Enjoyment with Ali Abdaal -- Ali Abdaal (2024-08-26) [transcript](../transcripts/2024-08-26-optimizing-your-life-for-enjoyment-with-ali-abdaal/transcript_clean.md) (primary)
+- **#65** How to Conquer Public Speaking Anxiety with Tristan de Montebello -- Tristan de Montebello (2024-09-05) [transcript](../transcripts/2024-09-05-how-to-conquer-public-speaking-anxiety-with-tristan-de-montebello/transcript_clean.md) (primary)
+- **#66** Overcoming the Inner-Critic, Reclaiming Aliveness & Learning Somatic Intuition with River Kenna -- River Kenna (2024-09-11) [transcript](../transcripts/2024-09-11-overcoming-the-inner-critic-reclaiming-aliveness-learning-somatic-intuition-with-river-kenna/transcript_clean.md) (primary)
+- **#67** Meet the Man Reimagining Neuroscience: Michael Edward Johnson (2024-12-17) [transcript](../transcripts/2024-12-17-meet-the-man-reimagining-neuroscience-michael-edward-johnson/transcript_clean.md) (primary)
+- **#68** Minimum Viable Woo, Trusting Curiosity & Navigating a Dark Night of the Soul with Tom Morgan -- Tom Morgan (2025-01-06) [transcript](../transcripts/2025-01-06-minimum-viable-woo-trusting-curiosity-navigating-a-dark-night-of-the-soul-with-tom-morgan/transcript_clean.md) (primary)
+- **#69** You Are One Question Away From a Completely Different Life with Marc Champagne -- Marc Champagne (2025-02-05) [transcript](../transcripts/2025-02-05-you-are-one-question-away-from-a-completely-different-life-with-marc-champagne/transcript_clean.md) (primary)
+- **#70** Embracing Twilight Zones, Self-Exploration & Living with OCD with Dan Shipper -- OCD with Dan Shipper (2025-02-11) [transcript](../transcripts/2025-02-11-embracing-twilight-zones-self-exploration-living-with-ocd-with-dan-shipper/transcript_clean.md) (primary)
+- **#71** Focusing on What Matters Most with Nat Eliason -- Nat Eliason (2025-02-20) [transcript](../transcripts/2025-02-20-focusing-on-what-matters-most-with-nat-eliason/transcript_clean.md) (primary)
+- **#72** Unlocking Embodied Leadership with Franziska Gonder -- Franziska Gonder (2025-04-07) [transcript](../transcripts/2025-04-07-unlocking-embodied-leadership-with-franziska-gonder/transcript_clean.md) (primary)
+- **#73** Common Pitfalls on the Path of Inner Transformation with Joe Hudson -- Joe Hudson (2025-08-24) [transcript](../transcripts/2025-08-24-common-pitfalls-on-the-path-of-inner-transformation-with-joe-hudson/transcript_clean.md) (primary)
+- **#74** Tackling the Mental Health Crisis using Ketamine-Assisted Therapy with Dylan Beynon -- Dylan Beynon (2025-09-01) [transcript](../transcripts/2025-09-01-tackling-the-mental-health-crisis-using-ketamine-assisted-therapy-with-dylan-beynon/transcript_clean.md) (primary)
+- **#75** The Five Pillars for Improving Male Fertility with Josh Paigen -- Josh Paigen (2025-09-10) [transcript](../transcripts/2025-09-10-the-five-pillars-for-improving-male-fertility-with-josh-paigen/transcript_clean.md) (primary)
+- **#76** Behind the Scenes of Nervous System Mastery (2025-09-16) [transcript](../transcripts/2025-09-16-behind-the-scenes-of-nervous-system-mastery/transcript_clean.md) (primary)
+- **#77** Harnessing the Power of Belief with Nir Eyal -- Nir Eyal (2025-09-22) [transcript](../transcripts/2025-09-22-harnessing-the-power-of-belief-with-nir-eyal/transcript_clean.md) (primary)
+- **#78** Defence Against the Dark Arts of Distraction with Jay Vidyarthi -- Jay Vidyarthi (2025-09-30) [transcript](../transcripts/2025-09-30-defence-against-the-dark-arts-of-distraction-with-jay-vidyarthi/transcript_clean.md)
+
+## Psychedelics & Altered States
+
+*5 episodes*
+
+- **#44** Deep Fix: Exploring Hakomi & Ayahuasca as Antidotes to Addiction with Alex Olshonsky -- Alex Olshonsky (2023-01-26) [transcript](../transcripts/2023-01-26-deep-fix-exploring-hakomi-ayahuasca-as-antidotes-to-addiction-with-alex-olshonsky/transcript_clean.md)
+- **#46** The Orchestra of Ancient Healing Wisdom & Practices with Dr. John Churchill -- Dr. John Churchill (2023-03-08) [transcript](../transcripts/2023-03-08-the-orchestra-of-ancient-healing-wisdom-practices-with-dr-john-churchill/transcript_clean.md)
+- **#49** Growth Loops, Fertile Uncertainty & Ayahuasca Revelations with Anne-Laure Le Cunff -- Anne-Laure Le Cunff (2023-04-25) [transcript](../transcripts/2023-04-25-growth-loops-fertile-uncertainty-ayahuasca-revelations-with-anne-laure-le-cunff/transcript_clean.md)
+- **#54** Have We Solved Mental Healthcare? Exploring Psychedelic Therapy for Lasting Transformation with Dr Michael Yang -- Dr Michael Yang (2023-09-21) [transcript](../transcripts/2023-09-21-have-we-solved-mental-healthcare-exploring-psychedelic-therapy-for-lasting-transformation-with-dr-michael-yang/transcript_clean.md)
+- **#74** Tackling the Mental Health Crisis using Ketamine-Assisted Therapy with Dylan Beynon -- Dylan Beynon (2025-09-01) [transcript](../transcripts/2025-09-01-tackling-the-mental-health-crisis-using-ketamine-assisted-therapy-with-dylan-beynon/transcript_clean.md)
+
+## Relationships, Ritual & Belonging
+
+*9 episodes*
+
+- **#1** Kinaesthetic Literacy & Yoga as a Technology for Cultivating Good Humans with Karina Guthrie -- Karina Guthrie (2019-06-12) [transcript](../transcripts/2019-06-12-kinaesthetic-literacy-yoga-as-a-technology-for-cultivating-good-humans-with-karina-guthrie/transcript_clean.md)
+- **#21** Make Your Myth, Face Your Shadow & Own Your Truth with Erick Godsey -- Erick Godsey (2020-06-08) [transcript](../transcripts/2020-06-08-make-your-myth-face-your-shadow-own-your-truth-with-erick-godsey/transcript_clean.md) (primary)
+- **#22** The Everyday Wizardry of Ritual with Casper Ter Kuile -- Casper Ter Kuile (2020-06-22) [transcript](../transcripts/2020-06-22-the-everyday-wizardry-of-ritual-with-casper-ter-kuile/transcript_clean.md)
+- **#29** Effing the Ineffable, Re-Imagining Love & Relieving Reality of Its Seriousness with Alice Frank -- Alice Frank (2021-06-21) [transcript](../transcripts/2021-06-21-effing-the-ineffable-re-imagining-love-relieving-reality-of-its-seriousness-with-alice-frank/transcript_clean.md)
+- **#31** Exploring the Three Marriages of Self, Work and Partnership with Kelly Wilde -- Kelly Wilde (2021-10-13) [transcript](../transcripts/2021-10-13-exploring-the-three-marriages-of-self-work-and-partnership-with-kelly-wilde/transcript_clean.md)
+- **#33** Redefining Emotional Freedom, Exploring Healthy Ambition & Accessing Deep Joy with Joe Hudson -- Joe Hudson (2021-12-07) [transcript](../transcripts/2021-12-07-redefining-emotional-freedom-exploring-healthy-ambition-accessing-deep-joy-with-joe-hudson/transcript_clean.md)
+- **#37** The Pathless Path & The Magic of Non-Doing with Paul Millerd -- Paul Millerd (2022-03-28) [transcript](../transcripts/2022-03-28-the-pathless-path-the-magic-of-non-doing-with-paul-millerd/transcript_clean.md)
+- **#51** Becoming Fully Yourself, What AI Wants, Family Rituals & Rites of Passage with Kevin Kelly -- Kevin Kelly (2023-05-16) [transcript](../transcripts/2023-05-16-becoming-fully-yourself-what-ai-wants-family-rituals-rites-of-passage-with-kevin-kelly/transcript_clean.md)
+- **#68** Minimum Viable Woo, Trusting Curiosity & Navigating a Dark Night of the Soul with Tom Morgan -- Tom Morgan (2025-01-06) [transcript](../transcripts/2025-01-06-minimum-viable-woo-trusting-curiosity-navigating-a-dark-night-of-the-soul-with-tom-morgan/transcript_clean.md)
